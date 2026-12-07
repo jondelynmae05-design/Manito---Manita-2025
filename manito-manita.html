@@ -259,13 +259,15 @@ body::before {
 }
 
 
+
 /* =========================================================
    NAVIGATION BUTTONS
 ========================================================= */
 
 .kris-kringle-btn,
 .showdown-btn,
-.wish-here-btn {
+.wish-here-btn,
+.videos-btn {
 
     position: fixed;
 
@@ -297,9 +299,7 @@ body::before {
 
     text-decoration: none;
 
-    font-family:
-        "Cinzel",
-        serif;
+    font-family: "Cinzel", serif;
 
     font-size: 12px;
 
@@ -330,8 +330,7 @@ body::before {
         0 4px 10px rgba(0,0,0,.35),
         inset 0 0 0 1px rgba(255,255,255,.5);
 
-    transform:
-        translateX(-50%);
+    transform: translateX(-50%);
 
     transition:
         background .35s ease,
@@ -352,10 +351,11 @@ body::before {
 .showdown-btn {
     top: 65px;
 }
+
 .wish-here-btn {
- top: 110px;
-/* WISH HERE COLOR */
- background:
+    top: 110px;
+
+    background:
         linear-gradient(
             135deg,
             #F5E7C8,
@@ -368,13 +368,18 @@ body::before {
     border: 2px solid #9A742E;
 }
 
+.videos-btn {
+    top: 155px;
+}
+
 
 /* =========================================================
-   HOVER
+   HOVER EFFECTS
 ========================================================= */
 
 .kris-kringle-btn:hover,
-.showdown-btn:hover {
+.showdown-btn:hover,
+.videos-btn:hover {
 
     background:
         linear-gradient(
@@ -394,20 +399,28 @@ body::before {
         drop-shadow(0 5px 8px rgba(0,0,0,.4))
         drop-shadow(0 0 7px rgba(194,154,69,.25));
 }
+
 .wish-here-btn:hover {
-  background:
+
+    background:
         linear-gradient(
             135deg,
             #7A2025,
             #641B18 50%,
             #4A0A12
-
         );
 
     color: #FFF3D2;
 
     border: 2px solid #9A742E;
 
+    transform:
+        translateX(-50%)
+        translateY(-2px);
+
+    filter:
+        drop-shadow(0 5px 8px rgba(0,0,0,.4))
+        drop-shadow(0 0 7px rgba(194,154,69,.25));
 
 }
 
@@ -3764,12 +3777,24 @@ body::before {
 >
     ✦ THE SHOWDOWN ✦
 </a>
-<a href="https://teams.microsoft.com/l/chat/0/0?users=jmpyaras@olympus.com.ph"
-   target="_blank"
-   <a ... class="wish-here-btn">
+
+<a
+    href="https://teams.microsoft.com/l/chat/0/0?users=jmpyaras@olympus.com.ph"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wish-here-btn"
+>
     ✦ WISH HERE ✦
 </a>
 
+<a
+    href="https://rhyxie.github.io/rma/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="videos-btn"
+>
+    ✦ VIDEOS ✦
+</a>
 <!-- ======================================================
      REFRESH
 ======================================================= -->
